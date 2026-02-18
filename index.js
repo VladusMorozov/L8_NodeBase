@@ -1,0 +1,7 @@
+const hashPasswords = require('./modules/hashPasswords')
+hashPasswords()
+console.log("Mode:", process.env.MODE)
+console.log("Name:", process.env.NAME)
+console.log("Surname:", process.env.SURNAME)
+console.log("Group:", process.env.GROUP)
+console.log("Number:", process.env.NUMBER)
